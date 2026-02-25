@@ -72,16 +72,21 @@ typeFilter.addEventListener("change", displayEvents);
 
 displayEvents();
 
-
+document.addEventListener("DOMContentLoaded", function () {
   const links = document.querySelectorAll(".tab-container a");
-  const currentPage = window.location.pathname.split("/").pop();
+
+  let currentPage = window.location.pathname.split("/").pop();
+
+  // If opened as root (like localhost/), treat as index.html
+  if (currentPage === "") {
+    currentPage = "index.html";
+  }
 
   links.forEach(link => {
     const href = link.getAttribute("href");
-    if (
-      href === currentPage ||
-      (currentPage === "" && href === "index.html")
-    ) {
+
+    if (href === currentPage) {
       link.classList.add("active");
     }
   });
+});
