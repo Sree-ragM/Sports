@@ -73,11 +73,15 @@ typeFilter.addEventListener("change", displayEvents);
 displayEvents();
 
 
+  const links = document.querySelectorAll(".tab-container a");
   const currentPage = window.location.pathname.split("/").pop();
 
-  if (currentPage === "events.html") {
-    document.getElementById("eventsTab").classList.add("active");
-  } 
-  else if (currentPage === "index.html" || currentPage === "") {
-    document.getElementById("leaderboardTab").classList.add("active");
-  }
+  links.forEach(link => {
+    const href = link.getAttribute("href");
+    if (
+      href === currentPage ||
+      (currentPage === "" && href === "index.html")
+    ) {
+      link.classList.add("active");
+    }
+  });
