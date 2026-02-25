@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="events.css">
+    <title>Biolympics events</title>
+    <link rel="icon" type="image/x-icon" href="Sports svg.svg">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo left-logo">
+            <img src="ASBT_logo.png" alt="Left Logo" id="leftLogo" />
+        </div>
+
+    
+        <div class="logo right-logo">
+            <img src="creatome_white.png" alt="Right Logo" id="rightLogo" />
+        </div>
+    </nav>
+
+    <div class="title-section">
+        <img src="Sports svg.svg" alt="biolympics_logo">
+        <h1 class="main-title">Biolympics 2026</h1>
+    </div>
+
+    <div class="tab-container">
+        <a href="index.html" id="leaderboardTab">Leaderboard</a>
+        <a href="events.html" id="eventsTab">Events</a>
+    </div>
+
+    <div class="wrap">
+
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search event...">
+            <select id="categoryFilter">
+                <option value="">All Categories</option>
+                <option value="B">Boys</option>
+                <option value="G">Girls</option>
+                <option value="MIXED">Mixed</option>
+            </select>
+            <select id="typeFilter">
+                <option value="">All Types</option>
+                <option value="INDIVIDUAL">Individual</option>
+                <option value="GROUP">Group</option>
+            </select>
+        </div>
+
+        <div class="event-grid" id="eventContainer"></div>
+    </div>
+<script src="events.js"></script>
+</body>
+
+</html>
