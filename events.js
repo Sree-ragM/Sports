@@ -75,12 +75,9 @@ displayEvents();
 
   const currentPage = window.location.pathname.split("/").pop();
 
-
-
-  if (currentPage === "index.html") {
-    document.getElementById("leaderboardTab").classList.add("active");
-}
-  
-  if (currentPage === "events.html" || currentPage === "") {
+  if (currentPage === "events.html") {
     document.getElementById("eventsTab").classList.add("active");
+  } 
+  else if (currentPage === "index.html" || currentPage === "") {
+    document.getElementById("leaderboardTab").classList.add("active");
   }

@@ -91,15 +91,14 @@
     </footer>
     <script>
 
-    const currentPage = window.location.pathname.split("/").pop();
+      const currentPage = window.location.pathname.split("/").pop();
 
-    if (currentPage === "events.html" || currentPage === "") {
-      document.getElementById("eventsTab").classList.add("active");
-  }
-
-    if (currentPage === "index.html") {
-      document.getElementById("leaderboardTab").classList.add("active");
-  }
+      if (currentPage === "events.html") {
+        document.getElementById("eventsTab").classList.add("active");
+      }
+      else if (currentPage === "index.html" || currentPage === "") {
+        document.getElementById("leaderboardTab").classList.add("active");
+      }
 </script>    
   </body>
 </html>
