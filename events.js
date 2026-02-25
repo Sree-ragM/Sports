@@ -77,7 +77,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
   let currentPage = window.location.pathname.split("/").pop();
 
-  // If opened as root (like localhost/), treat as index.html
   if (currentPage === "") {
     currentPage = "index.html";
   }
