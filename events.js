@@ -79,6 +79,6 @@ displayEvents();
     document.getElementById("eventsTab").classList.add("active");
   }
 
-  if (currentPage === "leaderboard.html") {
+  if (currentPage === "index.html") {
     document.getElementById("leaderboardTab").classList.add("active");
   }
